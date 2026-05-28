@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Bestie</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      background: linear-gradient(135deg,#ffb6d9,#9ecbff);
+      color:white;
+    }
+
+    .card{
+      width:90%;
+      max-width:700px;
+      background:rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      border-radius:25px;
+      padding:50px;
+      text-align:center;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+      animation: fadeIn 2s ease;
+    }
+
+    h1{
+      font-size:60px;
+      margin-bottom:20px;
+      animation: glow 2s infinite alternate;
+    }
+
+    h2{
+      font-size:28px;
+      margin-bottom:20px;
+    }
+
+    p{
+      font-size:20px;
+      line-height:1.8;
+      margin-bottom:20px;
+    }
+
+    .quote{
+      font-style:italic;
+      font-size:22px;
+      margin-top:20px;
+      color:#fff0f8;
+    }
+
+    button{
+      margin-top:30px;
+      padding:15px 35px;
+      border:none;
+      border-radius:30px;
+      background:white;
+      color:#ff4fa3;
+      font-size:18px;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#ff4fa3;
+      color:white;
+      transform:scale(1.05);
+    }
+
+    @keyframes glow{
+      from{
+        text-shadow:0 0 10px white;
+      }
+      to{
+        text-shadow:0 0 25px white;
+      }
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    .hearts span{
+      position:absolute;
+      bottom:-50px;
+      font-size:25px;
+      animation: float 8s linear infinite;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(0);
+        opacity:1;
+      }
+      100%{
+        transform:translateY(-110vh);
+        opacity:0;
+      }
+    }
+
+    .hearts span:nth-child(1){ left:10%; animation-delay:0s; }
+    .hearts span:nth-child(2){ left:20%; animation-delay:2s; }
+    .hearts span:nth-child(3){ left:35%; animation-delay:4s; }
+    .hearts span:nth-child(4){ left:50%; animation-delay:1s; }
+    .hearts span:nth-child(5){ left:65%; animation-delay:3s; }
+    .hearts span:nth-child(6){ left:80%; animation-delay:5s; }
+    .hearts span:nth-child(7){ left:90%; animation-delay:2s; }
+
+    @media(max-width:600px){
+      h1{
+        font-size:40px;
+      }
+
+      h2{
+        font-size:22px;
+      }
+
+      p{
+        font-size:18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <h1>🎂 Happy Birthday 🎂</h1>
+
+    <h2>Dear Bestiee Broooo💖</h2>
+
+    <p>
+      On this beautiful day, I just want to thank you
+      for being such an amazing person in my life ✨
+    </p>
+
+    <p>
+      May your birthday be filled with happiness,
+      laughter, success, and unforgettable memories 🌸
+    </p>
+
+    <div class="quote">
+      “Some people make the world brighter just by being in it 💕.you are one of them.”
+    </div>
+
+    <button onclick="surprise()">
+      Click for Surprise 🎁
+    </button>
+
+  </div>
+
+  <!-- Floating Hearts -->
+  <div class="hearts">
+    <span>💖</span>
+    <span>💕</span>
+    <span>💗</span>
+    <span>💞</span>
+    <span>💓</span>
+    <span>💘</span>
+    <span>💝</span>
+  </div>
+
+  <script>
+    function surprise() {
+      alert("🎉 Happy Birthday Bestie 💖✨\nMay all your dreams come true!\nBe my Broo always");
+    }
+  </script>
+
+</body>
+</html>
